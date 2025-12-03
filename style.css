@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Exa:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Lexend Exa", sans-serif;
+    background-image: url("images/bg.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+header {
+    display: flex;
+    background: linear-gradient(to right, #3F0000, #FF2020, #ff202056, #3F0000);
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 20px;
+    margin: 2%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+h1 {
+    color: white;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 50px;
+}
+
+.nava {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    display: flex;
+    background-color: #61010154;
+    margin: 2%;
+    padding: 1%;
+    border-radius: 25px;
+}
+
+h2 {
+    color:yellow
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.text {
+    color: white;
+    line-height: 34px;
+    font-size: 22px;
+    /* max-width: 70%; */
+}
+
+footer {
+    display: flex;
+    background: linear-gradient(to right, #3F0000, #ff20202d, #ff202038, #3f000000);
+    align-items: center;
+    justify-content: f;
+    border-radius: 20px;
+    margin: 2%;
+    padding: 1%;
+    color: white;
+}
