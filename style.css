@@ -78,3 +78,55 @@ footer {
     padding: 1%;
     color: white;
 }
+
+
+@media (min-width: 768px) and (max-width: 991px) {
+    header {
+        margin: 1%;
+        flex-direction: column;
+        gap: 20px;
+        padding-bottom: 2%;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    a {
+        font-size: 18px;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .text {
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    body, html {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .text {
+        font-size: 16px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+}
